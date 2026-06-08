@@ -1,0 +1,131 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body{
+    background: linear-gradient(135deg,#0f172a,#1e3a8a,#2563eb);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.contenedor{
+    width: 1200px;
+    background: white;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 15px 40px rgba(0,0,0,.3);
+}
+
+header{
+    background: linear-gradient(90deg,#1e40af,#3b82f6);
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+header h1{
+    font-size: 2.5rem;
+    letter-spacing: 3px;
+}
+
+.principal{
+    display: flex;
+    min-height: 550px;
+}
+
+.menu{
+    width: 280px;
+    background: #0f172a;
+    padding: 25px;
+}
+
+.menu h2{
+    color: white;
+    text-align: center;
+    margin-bottom: 25px;
+    border-bottom: 2px solid #3b82f6;
+    padding-bottom: 10px;
+}
+
+.menu a{
+    display: block;
+    text-decoration: none;
+    color: white;
+    background: #1e293b;
+    padding: 15px;
+    margin-bottom: 12px;
+    border-radius: 10px;
+    transition: .3s;
+    font-weight: bold;
+}
+
+.menu a:hover{
+    background: #3b82f6;
+    transform: translateX(10px);
+}
+
+.contenido{
+    flex: 1;
+    padding: 40px;
+    background: #f8fafc;
+}
+
+.contenido h2{
+    text-align: center;
+    color: #1e40af;
+    margin-bottom: 20px;
+    font-size: 2rem;
+}
+
+.contenido img{
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,.2);
+    margin-bottom: 20px;
+    transition: .4s;
+}
+
+.contenido img:hover{
+    transform: scale(1.05);
+}
+
+.contenido p{
+    max-width: 800px;
+    margin: auto;
+    text-align: justify;
+    line-height: 1.8;
+    color: #334155;
+    font-size: 17px;
+}
+
+footer{
+    background: #0f172a;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    font-size: 14px;
+}
+
+@media(max-width:900px){
+
+    .principal{
+        flex-direction: column;
+    }
+
+    .menu{
+        width: 100%;
+    }
+
+    .contenido{
+        padding: 25px;
+    }
+
+    header h1{
+        font-size: 2rem;
+    }
+}

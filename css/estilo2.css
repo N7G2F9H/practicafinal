@@ -1,0 +1,154 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    min-height: 100vh;
+    background: linear-gradient(135deg,#0f172a,#1e293b,#334155);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, sans-serif;
+}
+
+.contenedor{
+    display: grid;
+    grid-template-columns: repeat(2, 220px);
+    gap: 20px;
+    padding: 25px;
+}
+
+.caja{
+    height: 220px;
+    background: rgba(255,255,255,0.1);
+    backdrop-filter: blur(10px);
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 10px 25px rgba(0,0,0,.3);
+    transition: .4s;
+}
+
+.caja:hover{
+    transform: translateY(-8px);
+}
+
+.figura1{
+    width: 100px;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.rojo{
+    height: 35px;
+    background: #ef4444;
+}
+
+.amarillo{
+    height: 35px;
+    background: #fbff00;
+}
+
+.verde{
+    height: 35px;
+    background: #00c721;
+}
+
+.figura2{
+    width: 120px;
+    height: 80px;
+    background: #fb923c;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 15px;
+}
+
+.azul{
+    width: 80px;
+    height: 45px;
+    background: #2563eb;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+}
+
+.amarillo2{
+    width: 35px;
+    height: 15px;
+    background: yellow;
+    border-radius: 5px;
+}
+
+.figura3{
+    width: 120px;
+    height: 80px;
+    display: flex;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.rojo2{
+    flex: 1;
+    background: #ff0000;
+}
+
+.amarillo3{
+    flex: 1;
+    background: #fffb00;
+}
+
+.verde2{
+    flex: 1;
+    background: rgb(38, 190, 0);
+}
+
+.circulo1{
+    width: 110px;
+    height: 110px;
+    background: #111827;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.circulo2{
+    width: 70px;
+    height: 70px;
+    background: #6b7280;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.circulo3{
+    width: 25px;
+    height: 25px;
+    background: #facc15;
+    border-radius: 50%;
+}
+
+@media(max-width:600px){
+
+    .contenedor{
+        grid-template-columns: 1fr;
+    }
+
+    .caja{
+        width: 220px;
+    }
+}
+
+.foto {
+    border-radius: 50%;
+    width: 100px;
+    height: 100px;
+
+}

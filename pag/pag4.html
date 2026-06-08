@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conversor de Bases</title>
+    <link rel="stylesheet" href="../css/estilo4.css">
+</head>
+<body>
+
+<div class="contenedor">
+
+    <h2>CONVERSOR DE BASES</h2>
+
+    <label>BASE ORIGEN:</label>
+    <select id="baseOrigen">
+        <option value="2">Binario</option>
+        <option value="8">Octal</option>
+        <option value="10" selected>Decimal</option>
+        <option value="16">Hexadecimal</option>
+    </select>
+
+    <label>NÚMERO:</label>
+    <input type="text" id="numero">
+
+    <label>BASE DESTINO:</label>
+    <select id="baseDestino">
+        <option value="2">Binario</option>
+        <option value="8">Octal</option>
+        <option value="10">Decimal</option>
+        <option value="16">Hexadecimal</option>
+    </select>
+
+    <button onclick="convertir()">CALC</button>
+
+    <input type="text" id="resultado" readonly>
+
+</div>
+<br>
+<br>
+     <span> <a href="../index.html">
+    <img src="../img/volver.jpg" alt="" class="foto">
+    </a></span>
+   
+<script src="../js/conversordebases.js"></script>
+
+</body>
+</html>
